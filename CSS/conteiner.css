@@ -1,0 +1,48 @@
+.curriculo{
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar{
+    width: 30%;
+    background-color: #fa212100;
+    color: white;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.sidebar h3{
+    color: white;
+    margin-top: 30px;
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+}
+
+.lado-direito{
+    border-radius: 20px solid #5f949b;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecalho{
+    padding: 50px;
+    background-color: #5f949b;
+    color: white;
+}
+
+.conteudo{
+    flex: 1;
+    background-color: white;
+
+    padding-top: 1px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    padding-left: 50px;
+}
+
+.conteudo p{
+    color : #4d6979;
+}
+
+/* --- Eu tirei a opacidade da cor da sidebar e do cabeçalho pra trocar a cor é so mexer no cor.css ou aumentar a opacidade --- */

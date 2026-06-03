@@ -1,0 +1,19 @@
+.sidebar section{
+        margin-top: 34px;
+}
+
+.sidebar h3{
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+}
+
+.conteudo section{
+    margin-bottom: 40px;
+}
+
+.conteudo h2{
+    color: #4f7185;
+    border-bottom: 2px solid #4f7185;
+    padding-bottom: 10px;
+}
+
